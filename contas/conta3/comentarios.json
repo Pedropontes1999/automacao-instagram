@@ -1,11 +1,11 @@
 {
   "dia": "2026-11-29",
-  "hoje": 73,
+  "hoje": 88,
   "varredura": {
     "posts_varridos": 466,
     "depois": "QVFIVE40cndfMWl6ajFUNVY1NWNmbTg1RUE1d2R6QlZADMVhuVkZAyOEhPUFJLbklLTzRHc1JmUWFTS21OREJuSWViVTA4RkZA1RjlHWmpJRllHM3llbWZAfemNR"
   },
-  "erro": "fetch failed",
-  "total": 7982,
-  "atualizado": "2026-11-29T02:27:59.512Z"
+  "erro": null,
+  "total": 7997,
+  "atualizado": "2026-11-29T02:59:39.708Z"
 }
