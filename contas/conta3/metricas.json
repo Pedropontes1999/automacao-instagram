@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-30T00:50:30.282Z",
-  "seguidores": 33845,
+  "atualizado": "2026-11-30T01:20:22.583Z",
+  "seguidores": 33856,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 24892,
+      "views": 24894,
       "likes": 490,
       "comentarios": 4
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 28456,
+      "views": 28458,
       "likes": 638,
       "comentarios": 6
     },
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 22720,
+      "views": 22721,
       "likes": 423,
       "comentarios": 2
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1051081,
-      "likes": 112423,
+      "views": 1051243,
+      "likes": 112437,
       "comentarios": 695
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 600621,
-      "likes": 57514,
+      "views": 600652,
+      "likes": 57518,
       "comentarios": 339
     },
     {
@@ -200,9 +200,9 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 693001,
-      "likes": 54605,
-      "comentarios": 1046
+      "views": 693034,
+      "likes": 54609,
+      "comentarios": 1050
     },
     {
       "id": "18356689363216766",
@@ -292,6 +292,6 @@
     "2026-11-27": 32664,
     "2026-11-28": 33246,
     "2026-11-29": 33828,
-    "2026-11-30": 33845
+    "2026-11-30": 33856
   }
 }
