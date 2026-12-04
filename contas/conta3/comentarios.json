@@ -1,11 +1,11 @@
 {
   "dia": "2026-12-04",
-  "hoje": 137,
+  "hoje": 152,
   "varredura": {
     "posts_varridos": 466,
     "depois": "QVFIVE40cndfMWl6ajFUNVY1NWNmbTg1RUE1d2R6QlZADMVhuVkZAyOEhPUFJLbklLTzRHc1JmUWFTS21OREJuSWViVTA4RkZA1RjlHWmpJRllHM3llbWZAfemNR"
   },
-  "erro": "Please reduce the amount of data you're asking for, then retry your request",
-  "total": 9046,
-  "atualizado": "2026-12-04T05:23:48.950Z"
+  "erro": null,
+  "total": 9061,
+  "atualizado": "2026-12-04T05:59:31.882Z"
 }
