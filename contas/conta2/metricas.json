@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-04T08:10:23.534Z",
-  "seguidores": 69120,
+  "atualizado": "2026-12-04T09:10:22.825Z",
+  "seguidores": 69118,
   "total_posts": 959,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "17926686669224940",
       "data": "2026-11-23T22:10:56+0000",
       "link": "https://www.instagram.com/reel/DgGa-MUgf9k/",
-      "views": 1322,
+      "views": 1324,
       "likes": 15,
       "comentarios": 0
     },
@@ -16,7 +16,7 @@
       "id": "17917047771282811",
       "data": "2026-11-23T21:11:49+0000",
       "link": "https://www.instagram.com/reel/DgGUNUUkV3l/",
-      "views": 1548,
+      "views": 1549,
       "likes": 30,
       "comentarios": 0
     },
@@ -48,8 +48,8 @@
       "id": "18118149737603556",
       "data": "2026-11-23T16:10:57+0000",
       "link": "https://www.instagram.com/reel/DgFxxySgMYC/",
-      "views": 2087,
-      "likes": 26,
+      "views": 2088,
+      "likes": 27,
       "comentarios": 0
     },
     {
@@ -64,7 +64,7 @@
       "id": "17867275386690860",
       "data": "2026-11-23T14:10:59+0000",
       "link": "https://www.instagram.com/reel/DgFkCw-jQUv/",
-      "views": 1614,
+      "views": 1615,
       "likes": 26,
       "comentarios": 0
     },
@@ -96,7 +96,7 @@
       "id": "17890402080691683",
       "data": "2026-11-23T10:11:07+0000",
       "link": "https://www.instagram.com/reel/DgFIlRqAmft/",
-      "views": 1014,
+      "views": 1015,
       "likes": 9,
       "comentarios": 0
     },
@@ -112,7 +112,7 @@
       "id": "18129842545885206",
       "data": "2026-11-23T08:11:30+0000",
       "link": "https://www.instagram.com/reel/DgE67DCFngr/",
-      "views": 937,
+      "views": 938,
       "likes": 10,
       "comentarios": 2
     },
@@ -160,7 +160,7 @@
       "id": "17974669056187645",
       "data": "2026-11-23T02:10:59+0000",
       "link": "https://www.instagram.com/reel/DgERpKVAZ3h/",
-      "views": 777,
+      "views": 778,
       "likes": 8,
       "comentarios": 0
     },
@@ -296,6 +296,6 @@
     "2026-12-01": 69198,
     "2026-12-02": 69159,
     "2026-12-03": 69120,
-    "2026-12-04": 69120
+    "2026-12-04": 69118
   }
 }
