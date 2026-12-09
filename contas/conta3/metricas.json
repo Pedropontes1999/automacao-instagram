@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-09T03:50:23.330Z",
-  "seguidores": 37545,
+  "atualizado": "2026-12-09T04:20:23.453Z",
+  "seguidores": 37554,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 27841,
+      "views": 27843,
       "likes": 557,
       "comentarios": 4
     },
@@ -16,15 +16,15 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 31835,
-      "likes": 723,
+      "views": 31840,
+      "likes": 724,
       "comentarios": 6
     },
     {
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 25389,
+      "views": 25391,
       "likes": 487,
       "comentarios": 2
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1190975,
-      "likes": 128361,
+      "views": 1191162,
+      "likes": 128381,
       "comentarios": 800
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 618330,
-      "likes": 59890,
+      "views": 618348,
+      "likes": 59892,
       "comentarios": 351
     },
     {
@@ -200,9 +200,9 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 752272,
-      "likes": 59320,
-      "comentarios": 1186
+      "views": 752312,
+      "likes": 59325,
+      "comentarios": 1187
     },
     {
       "id": "18356689363216766",
@@ -216,7 +216,7 @@
       "id": "17920738578446702",
       "data": "2026-10-16T00:50:47+0000",
       "link": "https://www.instagram.com/reel/DeiSR_6Erae/",
-      "views": 6205,
+      "views": 6206,
       "likes": 99,
       "comentarios": 2
     },
@@ -301,6 +301,6 @@
     "2026-12-06": 36832,
     "2026-12-07": 37177,
     "2026-12-08": 37503,
-    "2026-12-09": 37545
+    "2026-12-09": 37554
   }
 }
