@@ -1,11 +1,11 @@
 {
   "dia": "2026-12-12",
-  "hoje": 195,
+  "hoje": 196,
   "varredura": {
     "posts_varridos": 466,
     "depois": "QVFIVE40cndfMWl6ajFUNVY1NWNmbTg1RUE1d2R6QlZADMVhuVkZAyOEhPUFJLbklLTzRHc1JmUWFTS21OREJuSWViVTA4RkZA1RjlHWmpJRllHM3llbWZAfemNR"
   },
-  "erro": null,
-  "total": 10704,
-  "atualizado": "2026-12-12T06:30:56.885Z"
+  "erro": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "total": 10705,
+  "atualizado": "2026-12-12T06:52:02.998Z"
 }
