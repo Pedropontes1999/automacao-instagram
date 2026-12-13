@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-13T10:20:22.757Z",
-  "seguidores": 38661,
+  "atualizado": "2026-12-13T10:50:23.805Z",
+  "seguidores": 38664,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 28702,
+      "views": 28705,
       "likes": 576,
       "comentarios": 4
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 32827,
+      "views": 32829,
       "likes": 754,
       "comentarios": 6
     },
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 26178,
+      "views": 26179,
       "likes": 507,
       "comentarios": 2
     },
@@ -32,7 +32,7 @@
       "id": "18116193428049020",
       "data": "2026-10-16T12:21:20+0000",
       "link": "https://www.instagram.com/reel/DejhSH9EgPB/",
-      "views": 30103,
+      "views": 30104,
       "likes": 531,
       "comentarios": 8
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1249563,
-      "likes": 134878,
+      "views": 1249852,
+      "likes": 134899,
       "comentarios": 842
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 622229,
-      "likes": 60391,
+      "views": 622243,
+      "likes": 60393,
       "comentarios": 355
     },
     {
@@ -200,7 +200,7 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 766619,
+      "views": 766638,
       "likes": 60416,
       "comentarios": 1228
     },
@@ -305,6 +305,6 @@
     "2026-12-10": 37984,
     "2026-12-11": 38222,
     "2026-12-12": 38518,
-    "2026-12-13": 38661
+    "2026-12-13": 38664
   }
 }
