@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-14T04:20:27.261Z",
-  "seguidores": 38950,
+  "atualizado": "2026-12-14T04:50:25.870Z",
+  "seguidores": 38948,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -48,7 +48,7 @@
       "id": "18095053814469959",
       "data": "2026-10-16T11:21:00+0000",
       "link": "https://www.instagram.com/reel/DejaY_qkVAl/",
-      "views": 21089,
+      "views": 0,
       "likes": 481,
       "comentarios": 12
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1257675,
-      "likes": 135711,
-      "comentarios": 847
+      "views": 0,
+      "likes": 135732,
+      "comentarios": 848
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
       "views": 622620,
-      "likes": 60418,
+      "likes": 60419,
       "comentarios": 357
     },
     {
@@ -88,7 +88,7 @@
       "id": "18143595451593548",
       "data": "2026-10-16T08:51:00+0000",
       "link": "https://www.instagram.com/reel/DejJN-rjmnt/",
-      "views": 13810,
+      "views": 0,
       "likes": 143,
       "comentarios": 0
     },
@@ -104,7 +104,7 @@
       "id": "18106476203634054",
       "data": "2026-10-16T07:51:39+0000",
       "link": "https://www.instagram.com/reel/DejCbBfk_B9/",
-      "views": 15763,
+      "views": 0,
       "likes": 256,
       "comentarios": 4
     },
@@ -201,8 +201,8 @@
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
       "views": 0,
-      "likes": 60556,
-      "comentarios": 1230
+      "likes": 60558,
+      "comentarios": 1231
     },
     {
       "id": "18356689363216766",
@@ -240,7 +240,7 @@
       "id": "18142865200717750",
       "data": "2026-10-15T23:20:59+0000",
       "link": "https://www.instagram.com/reel/DeiH_NtklAr/",
-      "views": 0,
+      "views": 4597,
       "likes": 73,
       "comentarios": 3
     }
@@ -306,6 +306,6 @@
     "2026-12-11": 38222,
     "2026-12-12": 38518,
     "2026-12-13": 38889,
-    "2026-12-14": 38950
+    "2026-12-14": 38948
   }
 }
