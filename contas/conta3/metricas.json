@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-15T03:20:26.078Z",
-  "seguidores": 39221,
+  "atualizado": "2026-12-15T03:50:21.524Z",
+  "seguidores": 39222,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -64,15 +64,15 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1265325,
-      "likes": 136528,
+      "views": 1265459,
+      "likes": 136551,
       "comentarios": 854
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 623029,
+      "views": 623034,
       "likes": 60464,
       "comentarios": 357
     },
@@ -200,7 +200,7 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 771839,
+      "views": 771861,
       "likes": 60800,
       "comentarios": 1241
     },
@@ -307,6 +307,6 @@
     "2026-12-12": 38518,
     "2026-12-13": 38889,
     "2026-12-14": 39181,
-    "2026-12-15": 39221
+    "2026-12-15": 39222
   }
 }
