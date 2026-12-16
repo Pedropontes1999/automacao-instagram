@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-16T08:20:23.919Z",
-  "seguidores": 39446,
+  "atualizado": "2026-12-16T08:50:24.684Z",
+  "seguidores": 39447,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 33356,
+      "views": 33359,
       "likes": 771,
       "comentarios": 6
     },
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 26592,
+      "views": 26594,
       "likes": 523,
       "comentarios": 4
     },
@@ -32,7 +32,7 @@
       "id": "18116193428049020",
       "data": "2026-10-16T12:21:20+0000",
       "link": "https://www.instagram.com/reel/DejhSH9EgPB/",
-      "views": 30576,
+      "views": 30579,
       "likes": 540,
       "comentarios": 10
     },
@@ -40,7 +40,7 @@
       "id": "18123345046916438",
       "data": "2026-10-16T11:51:45+0000",
       "link": "https://www.instagram.com/reel/Dejd65ACtCV/",
-      "views": 29464,
+      "views": 29465,
       "likes": 467,
       "comentarios": 0
     },
@@ -48,7 +48,7 @@
       "id": "18095053814469959",
       "data": "2026-10-16T11:21:00+0000",
       "link": "https://www.instagram.com/reel/DejaY_qkVAl/",
-      "views": 21295,
+      "views": 21296,
       "likes": 486,
       "comentarios": 12
     },
@@ -56,7 +56,7 @@
       "id": "18101539964056613",
       "data": "2026-10-16T10:51:29+0000",
       "link": "https://www.instagram.com/reel/DejXA2KEQcU/",
-      "views": 21271,
+      "views": 21272,
       "likes": 484,
       "comentarios": 4
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1275740,
-      "likes": 137601,
+      "views": 1275885,
+      "likes": 137620,
       "comentarios": 859
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 623527,
-      "likes": 60501,
+      "views": 623532,
+      "likes": 60500,
       "comentarios": 357
     },
     {
@@ -200,8 +200,8 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 775263,
-      "likes": 61074,
+      "views": 775295,
+      "likes": 61076,
       "comentarios": 1247
     },
     {
@@ -308,6 +308,6 @@
     "2026-12-13": 38889,
     "2026-12-14": 39181,
     "2026-12-15": 39391,
-    "2026-12-16": 39446
+    "2026-12-16": 39447
   }
 }
