@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18T23:10:29.170Z",
+  "atualizado": "2026-12-19T00:10:34.756Z",
   "seguidores": 68518,
   "total_posts": 959,
   "erro": null,
@@ -8,7 +8,7 @@
       "id": "17926686669224940",
       "data": "2026-11-23T22:10:56+0000",
       "link": "https://www.instagram.com/reel/DgGa-MUgf9k/",
-      "views": 1611,
+      "views": 1612,
       "likes": 20,
       "comentarios": 0
     },
@@ -16,7 +16,7 @@
       "id": "17917047771282811",
       "data": "2026-11-23T21:11:49+0000",
       "link": "https://www.instagram.com/reel/DgGUNUUkV3l/",
-      "views": 1924,
+      "views": 1925,
       "likes": 39,
       "comentarios": 0
     },
@@ -310,6 +310,7 @@
     "2026-12-15": 68605,
     "2026-12-16": 68578,
     "2026-12-17": 68559,
-    "2026-12-18": 68518
+    "2026-12-18": 68518,
+    "2026-12-19": 68518
   }
 }
