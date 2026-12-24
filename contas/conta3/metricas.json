@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-24T00:50:33.770Z",
-  "seguidores": 41788,
+  "atualizado": "2026-12-24T01:20:31.560Z",
+  "seguidores": 41792,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 30492,
+      "views": 30495,
       "likes": 628,
       "comentarios": 9
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 34865,
+      "views": 34867,
       "likes": 830,
       "comentarios": 9
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1344471,
-      "likes": 144575,
+      "views": 1344615,
+      "likes": 144596,
       "comentarios": 1048
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 629254,
-      "likes": 61313,
+      "views": 629269,
+      "likes": 61318,
       "comentarios": 358
     },
     {
@@ -136,7 +136,7 @@
       "id": "18131045894497170",
       "data": "2026-10-16T05:51:00+0000",
       "link": "https://www.instagram.com/reel/Dei0oRegY82/",
-      "views": 8906,
+      "views": 8907,
       "likes": 119,
       "comentarios": 0
     },
@@ -200,9 +200,9 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 793479,
-      "likes": 62458,
-      "comentarios": 1272
+      "views": 793504,
+      "likes": 62460,
+      "comentarios": 1273
     },
     {
       "id": "18356689363216766",
@@ -316,6 +316,6 @@
     "2026-12-21": 41241,
     "2026-12-22": 41457,
     "2026-12-23": 41774,
-    "2026-12-24": 41788
+    "2026-12-24": 41792
   }
 }
