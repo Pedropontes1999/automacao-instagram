@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-24T22:20:27.569Z",
-  "seguidores": 42088,
+  "atualizado": "2026-12-24T22:50:26.999Z",
+  "seguidores": 42093,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 30655,
+      "views": 30657,
       "likes": 631,
       "comentarios": 9
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 35014,
+      "views": 35015,
       "likes": 833,
       "comentarios": 9
     },
@@ -64,15 +64,15 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1353521,
-      "likes": 145406,
+      "views": 1353670,
+      "likes": 145416,
       "comentarios": 1051
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 630039,
+      "views": 630055,
       "likes": 61427,
       "comentarios": 358
     },
@@ -104,7 +104,7 @@
       "id": "18106476203634054",
       "data": "2026-10-16T07:51:39+0000",
       "link": "https://www.instagram.com/reel/DejCbBfk_B9/",
-      "views": 16494,
+      "views": 16495,
       "likes": 273,
       "comentarios": 4
     },
@@ -176,7 +176,7 @@
       "id": "18131354029701458",
       "data": "2026-10-16T03:20:59+0000",
       "link": "https://www.instagram.com/reel/Deijcw1CY5h/",
-      "views": 8481,
+      "views": 8482,
       "likes": 192,
       "comentarios": 4
     },
@@ -200,8 +200,8 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 795496,
-      "likes": 62623,
+      "views": 795525,
+      "likes": 62624,
       "comentarios": 1275
     },
     {
@@ -316,6 +316,6 @@
     "2026-12-21": 41241,
     "2026-12-22": 41457,
     "2026-12-23": 41774,
-    "2026-12-24": 42088
+    "2026-12-24": 42093
   }
 }
