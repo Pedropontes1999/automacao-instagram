@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-24T00:20:31.248Z",
-  "seguidores": 41781,
+  "atualizado": "2026-12-24T00:50:33.770Z",
+  "seguidores": 41788,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 30491,
+      "views": 30492,
       "likes": 628,
       "comentarios": 9
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 34864,
+      "views": 34865,
       "likes": 830,
       "comentarios": 9
     },
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 27774,
+      "views": 27775,
       "likes": 569,
       "comentarios": 7
     },
@@ -64,15 +64,15 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1344368,
-      "likes": 144569,
-      "comentarios": 1041
+      "views": 1344471,
+      "likes": 144575,
+      "comentarios": 1048
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 629248,
+      "views": 629254,
       "likes": 61313,
       "comentarios": 358
     },
@@ -200,9 +200,9 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 793423,
-      "likes": 62454,
-      "comentarios": 1268
+      "views": 793479,
+      "likes": 62458,
+      "comentarios": 1272
     },
     {
       "id": "18356689363216766",
@@ -316,6 +316,6 @@
     "2026-12-21": 41241,
     "2026-12-22": 41457,
     "2026-12-23": 41774,
-    "2026-12-24": 41781
+    "2026-12-24": 41788
   }
 }
