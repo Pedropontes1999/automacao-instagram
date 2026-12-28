@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-28T02:20:33.022Z",
-  "seguidores": 43183,
+  "atualizado": "2026-12-28T02:50:34.035Z",
+  "seguidores": 43193,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -8,7 +8,7 @@
       "id": "18121058485822612",
       "data": "2026-10-16T13:51:00+0000",
       "link": "https://www.instagram.com/reel/DejrjMGD-h7/",
-      "views": 31107,
+      "views": 31109,
       "likes": 638,
       "comentarios": 11
     },
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 35528,
+      "views": 35529,
       "likes": 842,
       "comentarios": 9
     },
@@ -40,7 +40,7 @@
       "id": "18123345046916438",
       "data": "2026-10-16T11:51:45+0000",
       "link": "https://www.instagram.com/reel/Dejd65ACtCV/",
-      "views": 31188,
+      "views": 31189,
       "likes": 499,
       "comentarios": 2
     },
@@ -64,17 +64,17 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1385868,
-      "likes": 148673,
-      "comentarios": 1071
+      "views": 1385993,
+      "likes": 148681,
+      "comentarios": 1072
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 632897,
-      "likes": 61839,
-      "comentarios": 364
+      "views": 632917,
+      "likes": 61840,
+      "comentarios": 365
     },
     {
       "id": "18387414007224862",
@@ -200,8 +200,8 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 799268,
-      "likes": 62918,
+      "views": 799277,
+      "likes": 62921,
       "comentarios": 1278
     },
     {
@@ -320,6 +320,6 @@
     "2026-12-25": 42487,
     "2026-12-26": 42812,
     "2026-12-27": 43138,
-    "2026-12-28": 43183
+    "2026-12-28": 43193
   }
 }
