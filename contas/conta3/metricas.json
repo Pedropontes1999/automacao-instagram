@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-30T01:20:45.138Z",
-  "seguidores": 43526,
+  "atualizado": "2026-12-30T01:50:31.169Z",
+  "seguidores": 43530,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 28447,
+      "views": 28448,
       "likes": 587,
       "comentarios": 7
     },
@@ -32,7 +32,7 @@
       "id": "18116193428049020",
       "data": "2026-10-16T12:21:20+0000",
       "link": "https://www.instagram.com/reel/DejhSH9EgPB/",
-      "views": 32526,
+      "views": 32527,
       "likes": 587,
       "comentarios": 13
     },
@@ -56,7 +56,7 @@
       "id": "18101539964056613",
       "data": "2026-10-16T10:51:29+0000",
       "link": "https://www.instagram.com/reel/DejXA2KEQcU/",
-      "views": 22403,
+      "views": 22404,
       "likes": 521,
       "comentarios": 4
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1404053,
-      "likes": 150471,
-      "comentarios": 1092
+      "views": 1404197,
+      "likes": 150489,
+      "comentarios": 1093
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 634295,
-      "likes": 62051,
+      "views": 634304,
+      "likes": 62054,
       "comentarios": 370
     },
     {
@@ -192,7 +192,7 @@
       "id": "17912153196522292",
       "data": "2026-10-16T02:20:56+0000",
       "link": "https://www.instagram.com/reel/DeicloAiApG/",
-      "views": 17536,
+      "views": 17537,
       "likes": 813,
       "comentarios": 8
     },
@@ -200,8 +200,8 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 801163,
-      "likes": 63053,
+      "views": 801184,
+      "likes": 63056,
       "comentarios": 1279
     },
     {
@@ -322,6 +322,6 @@
     "2026-12-27": 43138,
     "2026-12-28": 43363,
     "2026-12-29": 43516,
-    "2026-12-30": 43526
+    "2026-12-30": 43530
   }
 }
