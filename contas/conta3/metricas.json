@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-31T01:20:28.870Z",
-  "seguidores": 43682,
+  "atualizado": "2026-12-31T01:50:28.597Z",
+  "seguidores": 43688,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -16,7 +16,7 @@
       "id": "18105997970364877",
       "data": "2026-10-16T13:21:00+0000",
       "link": "https://www.instagram.com/reel/DejoHh_AUAu/",
-      "views": 35894,
+      "views": 35895,
       "likes": 856,
       "comentarios": 11
     },
@@ -24,7 +24,7 @@
       "id": "18098598347638428",
       "data": "2026-10-16T12:51:09+0000",
       "link": "https://www.instagram.com/reel/Dejkrr2D80w/",
-      "views": 28531,
+      "views": 28532,
       "likes": 590,
       "comentarios": 7
     },
@@ -64,16 +64,16 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1414026,
-      "likes": 151524,
+      "views": 1414166,
+      "likes": 151537,
       "comentarios": 1098
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 634840,
-      "likes": 62122,
+      "views": 634842,
+      "likes": 62124,
       "comentarios": 370
     },
     {
@@ -152,7 +152,7 @@
       "id": "17904844305596566",
       "data": "2026-10-16T04:51:18+0000",
       "link": "https://www.instagram.com/reel/Deitv8FAODx/",
-      "views": 7486,
+      "views": 7487,
       "likes": 91,
       "comentarios": 2
     },
@@ -200,9 +200,9 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 801811,
-      "likes": 63088,
-      "comentarios": 1280
+      "views": 801822,
+      "likes": 63090,
+      "comentarios": 1281
     },
     {
       "id": "18356689363216766",
@@ -323,6 +323,6 @@
     "2026-12-28": 43363,
     "2026-12-29": 43516,
     "2026-12-30": 43673,
-    "2026-12-31": 43682
+    "2026-12-31": 43688
   }
 }
