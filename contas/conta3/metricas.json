@@ -1,6 +1,6 @@
 {
-  "atualizado": "2027-01-01T22:20:29.151Z",
-  "seguidores": 43968,
+  "atualizado": "2027-01-01T22:50:22.749Z",
+  "seguidores": 43971,
   "total_posts": 210,
   "erro": null,
   "midias": [
@@ -48,7 +48,7 @@
       "id": "18095053814469959",
       "data": "2026-10-16T11:21:00+0000",
       "link": "https://www.instagram.com/reel/DejaY_qkVAl/",
-      "views": 22822,
+      "views": 22823,
       "likes": 529,
       "comentarios": 12
     },
@@ -56,7 +56,7 @@
       "id": "18101539964056613",
       "data": "2026-10-16T10:51:29+0000",
       "link": "https://www.instagram.com/reel/DejXA2KEQcU/",
-      "views": 22550,
+      "views": 22551,
       "likes": 527,
       "comentarios": 4
     },
@@ -64,15 +64,15 @@
       "id": "18448082911133024",
       "data": "2026-10-16T10:20:57+0000",
       "link": "https://www.instagram.com/reel/DejTgulmNGf/",
-      "views": 1430312,
-      "likes": 153150,
+      "views": 1430438,
+      "likes": 153157,
       "comentarios": 1132
     },
     {
       "id": "18006589773005829",
       "data": "2026-10-16T09:50:48+0000",
       "link": "https://www.instagram.com/reel/DejQFS9lY9A/",
-      "views": 635288,
+      "views": 635291,
       "likes": 62145,
       "comentarios": 372
     },
@@ -80,7 +80,7 @@
       "id": "18387414007224862",
       "data": "2026-10-16T09:21:00+0000",
       "link": "https://www.instagram.com/reel/DejMpm4FS_R/",
-      "views": 16503,
+      "views": 16504,
       "likes": 295,
       "comentarios": 7
     },
@@ -88,7 +88,7 @@
       "id": "18143595451593548",
       "data": "2026-10-16T08:51:00+0000",
       "link": "https://www.instagram.com/reel/DejJN-rjmnt/",
-      "views": 14992,
+      "views": 14993,
       "likes": 164,
       "comentarios": 0
     },
@@ -200,8 +200,8 @@
       "id": "17950815552293478",
       "data": "2026-10-16T01:51:01+0000",
       "link": "https://www.instagram.com/reel/DeiZKfwEul9/",
-      "views": 803283,
-      "likes": 63179,
+      "views": 803292,
+      "likes": 63181,
       "comentarios": 1285
     },
     {
@@ -324,6 +324,6 @@
     "2026-12-29": 43516,
     "2026-12-30": 43673,
     "2026-12-31": 43822,
-    "2027-01-01": 43968
+    "2027-01-01": 43971
   }
 }
