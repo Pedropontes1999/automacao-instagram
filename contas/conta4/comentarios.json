@@ -1,11 +1,11 @@
 {
-  "dia": "2027-01-01",
-  "hoje": 1,
+  "dia": "2027-01-02",
+  "hoje": 0,
   "varredura": {
     "posts_varridos": 10291,
     "fim": "2027-01-01T16:00:37.378Z"
   },
   "erro": null,
   "total": 6,
-  "atualizado": "2027-01-01T23:30:37.230Z"
+  "atualizado": "2027-01-02T00:00:34.245Z"
 }
