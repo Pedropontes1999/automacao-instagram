@@ -1,11 +1,11 @@
 {
   "dia": "2027-01-02",
-  "hoje": 78,
+  "hoje": 93,
   "varredura": {
     "posts_varridos": 1096,
     "depois": "QVFIVE40cndfMWl6ajFUNVY1NWNmbTg1RUE1d2R6QlZADMVhuVkZAyOEhPUFJLbklLTzRHc1JmUWFTS21OREJuSWViVTA4RkZA1RjlHWmpJRllHM3llbWZAfemNR"
   },
-  "erro": "An unknown error occurred",
-  "total": 13276,
-  "atualizado": "2027-01-02T05:21:18.565Z"
+  "erro": null,
+  "total": 13291,
+  "atualizado": "2027-01-02T06:00:30.245Z"
 }
